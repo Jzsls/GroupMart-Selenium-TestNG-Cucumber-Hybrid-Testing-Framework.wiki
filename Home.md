@@ -1,18 +1,26 @@
-# GroupMart Selenium TestNG Framework
+# GroupMart: Selenium-TestNG-Cucumber-Hybrid-Testing-Framework
 
 ## Overview
 
-The **GroupMart Selenium TestNG Framework** is a comprehensive test automation framework designed for testing web applications. It integrates Selenium WebDriver with TestNG and includes a portion of test cases written using Cucumber to demonstrate its usage.
+The **GroupMart: Selenium-TestNG-Cucumber-Hybrid-Testing-Framework** is a comprehensive test automation solution designed for testing web applications. This framework integrates Selenium WebDriver with TestNG and includes Cucumber for behavior-driven development (BDD) test cases, creating a hybrid approach to test automation.
 
 ## Features
 
-- **Selenium WebDriver** for browser automation
-- **TestNG** for test execution and reporting
-- **Cucumber** for behavior-driven development (BDD) test cases
-- Modular and maintainable test structure
-- Easy integration with CI/CD pipelines
+- **Selenium WebDriver** for rubust browser automation
+- **TestNG** for strategic BDD like data-driven testing (DDT) bsed on individual test type .xml profiles supporting parallel execution, flexible configurations, test grouping, and dependencies management for efficient and robust maven test suites
+- **Cucumber** for showcasing behavior-driven development (BDD) of test cases
+- **Implicit and Explicit wait mechanisms** for automating natural flow of AUT
+- **Page-Object-Model (POM) implementation using `Page Factory`** to make tests more readable, reusable, easier to maintain and code redundency safe
+- **Excellent HTML Test Reporting** using `Extent Reports` to visualize test results statistics
+- **Management of external test and internal app json data** using `Jaskson Databind` 
+- **Soft Assertions** usage specially in clean-up process after test execution for seemless program flow
+- **Retry Mechanism** using `IAnnotationTransformer` and `IRetryAnalyzer` interfaces to avoid test flakiness
+- **Fail Test Screenshot** using `ITestListener` to enhance test reporting
+- **Concurrency Problem** resolution for parallel test execution using `ThreadLocal` java class
+- **Java Streams** usage for code complexity reduction and test coherance enhancement
+- Easy **integration with CI/CD pipelines** using **Jenkins** and **GitHub Webhooks**
 
-## Prerequisites
+## Dependencies
 
 - **Java Development Kit (JDK)** 8 or higher
 - **Apache Maven** for dependency management

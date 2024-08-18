@@ -65,7 +65,7 @@ The **GroupMart: Selenium-TestNG-Cucumber-Hybrid-Testing-Framework** is a compre
 
 `pom.xml` - Entry point to test suites. This file contains all maven configuration and dependencies along with the individual test profiles to be executed with maven commands
 
-## Installation
+## Getting Started
 
 1. **Clone the repository:**
 
@@ -78,7 +78,9 @@ The **GroupMart: Selenium-TestNG-Cucumber-Hybrid-Testing-Framework** is a compre
 4. **Install all required maven dependencies**
    ```bash
    mvn clean install
-5. **Running Tests**
+
+## Running Tests
+
 - To run all tests:
    ```bash
    mvn test
@@ -89,3 +91,5 @@ here profileName could be **`e2e`** or **`Regression`** and browserName could be
 - To run Cucumber tests:
     ```bash
    mvn test -pCucumberTests -Dbrowser=`browserName`
+
+## Contribution and feedback are welcomed

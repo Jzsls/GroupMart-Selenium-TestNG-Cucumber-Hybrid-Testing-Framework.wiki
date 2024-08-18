@@ -70,4 +70,22 @@ The **GroupMart: Selenium-TestNG-Cucumber-Hybrid-Testing-Framework** is a compre
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/Jzsls/GroupMart.git
+   git clone https://github.com/Jzsls/GroupMart-Selenium-TestNG-Cucumber-Hybrid-Testing-Framework.git
+2. **Download Maven:**
+[maven download](https://maven.apache.org/download.cgi) - download **apache-maven-x.x.x-src.tar.gz** file for mac O.S and **apache-maven-x.x.x-src.zip** for win O.S. 
+3. **Install maven and set system path**  
+[How to Install Maven and Configure Environment Variables](https://www.qamadness.com/knowledge-base/how-to-install-maven-and-configure-environment-variables/)
+4. **Install all required maven dependencies**
+   ```bash
+   mvn clean install
+5. **Running Tests**
+- To run all tests:
+   ```bash
+   mvn test
+- To run specific TestNG test profile with browser of choice:
+    ```bash
+   mvn test -p`ProfileName` -Dbrowser=`browserName`
+here profileName could be **`e2e`** or **`Regression`** and browserName could be **`chrome`**, **`firefox`** or **`edge`**
+- To run Cucumber tests:
+    ```bash
+   mvn test -pCucumberTests -Dbrowser=`browserName`
